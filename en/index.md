@@ -117,14 +117,16 @@ main{padding:65px 16px 15px}
 .tiles .inspire .tile-name{font-size:21px}
 @media(max-width:700px){.tiles .inspire .tile-name{font-size:14px}.tiles .reading .tile-name{font-size:18px}}
 .latest-article{width:min(100%,680px);margin:15px auto 20px;padding:24px;text-align:center;background:#fff;border:1px solid #dedede;border-radius:6px}.latest-article p{margin:0 0 12px;line-height:1.6}.latest-article h1{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0 0 20px}.latest-article a{display:inline-block;padding:12px 24px;background:#171717;color:#fff;border-radius:30px;text-decoration:none}.latest-article a:hover{text-decoration:underline}
-.daily-reflections h2{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0}
+.daily-reflections h2{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0}.daily-reflection{margin-top:20px;text-align:left}.daily-reflection time{display:block;color:#666;font-size:14px;margin-bottom:12px}.daily-reflection p{margin:0;line-height:1.75}
 </style>
 <link rel="stylesheet" href="{{ '/assets/css/typography.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>
 <body>
 {% include language_switcher.html homepage=true %}
 <main>
-<section class="latest-article daily-reflections" aria-labelledby="daily-reflections-title"><h2 id="daily-reflections-title">Daily reflections</h2></section>
+<section class="latest-article daily-reflections" aria-labelledby="daily-reflections-title"><h2 id="daily-reflections-title">Daily reflections</h2>
+<article class="daily-reflection"><time datetime="2026-12-20">20 December 2026</time><p>I’ve been thinking about the way families live in the environment we live in. I feel that one of the problems of parenting today is that parents often have no interests of their own that they can share with their children. Instead of living life together, they organise their children’s lives, drive them from one activity to the next, and may gradually lose not only themselves but also the opportunity to truly get to know their children. It creates a strange situation in which parents devote an enormous amount of time to their children and yet may experience very little together.</p></article>
+</section>
 <section class="latest-article" aria-label="Latest article"><p>Download the latest article from Thursday, 29 October 2026</p><h1>Everyone keeps complaining about old people, but perhaps they know how to live</h1><a href="{{ '/assets/pdf/vsichni-porad-nadavaji-na-stary-2026-10-29.pdf' | relative_url }}" download>Download PDF (Czech, 1.1 MB)</a></section>
 
 <div class="tiles" aria-label="Mama rafiki — explore">

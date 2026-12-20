@@ -115,14 +115,16 @@ main{padding:65px 16px 15px}
 .tiles .tile .tile-name{min-width:0;max-width:100%;white-space:normal}
 @media(max-width:700px){.tiles .offer .tile-name,.tiles .work .tile-name,.tiles .write .tile-name{font-size:25px}.tiles .center{max-width:none}}
 .latest-article{width:min(100%,680px);margin:15px auto 20px;padding:24px;text-align:center;background:#fff;border:1px solid #dedede;border-radius:6px}.latest-article p{margin:0 0 12px;line-height:1.6}.latest-article h1{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0 0 20px}.latest-article a{display:inline-block;padding:12px 24px;background:#171717;color:#fff;border-radius:30px;text-decoration:none}.latest-article a:hover{text-decoration:underline}
-.daily-reflections h2{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0}
+.daily-reflections h2{font:400 clamp(24px,4vw,34px)/1.3 Georgia,serif;margin:0}.daily-reflection{margin-top:20px;text-align:left}.daily-reflection time{display:block;color:#666;font-size:14px;margin-bottom:12px}.daily-reflection p{margin:0;line-height:1.75}
 </style>
 <link rel="stylesheet" href="{{ '/assets/css/typography.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>
 <body>
 {% include language_switcher.html homepage=true %}
 <main>
-<section class="latest-article daily-reflections" aria-labelledby="daily-reflections-title"><h2 id="daily-reflections-title">Denní reflexe</h2></section>
+<section class="latest-article daily-reflections" aria-labelledby="daily-reflections-title"><h2 id="daily-reflections-title">Denní reflexe</h2>
+<article class="daily-reflection"><time datetime="2026-12-20">20. 12. 2026</time><p>Přemýšlím o životním stylu rodin v prostředí, ve kterém žijeme. Mám pocit, že jedním z problémů současného rodičovství je skutečnost, že rodiče často nemají vlastní zájmy, kterým by se mohli věnovat společně se svými dětmi. Místo společného života tak organizují život svých dětí, převážejí je z jednoho kroužku na druhý a postupně mohou ztrácet nejen sami sebe, ale i příležitost své děti skutečně poznávat. Vzniká zvláštní situace, kdy rodiče věnují dětem obrovské množství času, a přesto s nimi nemusejí mnoho skutečně prožívat.</p></article>
+</section>
 <section class="latest-article" aria-label="Nejnovější článek"><p>Stáhni si nejnovější článek ze čtvrtka 29. 10. 2026</p><h1>Všichni pořád nadávají na starý, ale možná právě oni ví jak žít</h1><a href="{{ '/assets/pdf/vsichni-porad-nadavaji-na-stary-2026-10-29.pdf' | relative_url }}" download>Stáhnout PDF (1,1 MB)</a></section>
 
 <div class="tiles" aria-label="Mama rafiki — rozcestník">
