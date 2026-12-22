@@ -23,8 +23,8 @@ permalink: /cs/
 .footer-contact{border:0;background:transparent;padding:12px;margin:-12px 0;cursor:pointer}
 .footer-contact:hover{text-decoration:underline;text-underline-offset:3px}
 .footer-contact:focus-visible{outline:2px solid #171717;outline-offset:2px}
-main{min-height:calc(100svh - 44px);display:grid;place-items:center;padding:46px 16px 18px}
-.tiles{container-type:inline-size;position:relative;width:min(100%,1040px,130svh);aspect-ratio:960/660}
+main{min-height:calc(100svh - 104px);display:grid;place-items:center;padding:46px 16px 18px}
+.tiles{container-type:inline-size;position:relative;width:min(100%,1040px,max(590px,calc(145svh - 246px)));aspect-ratio:960/660}
 .tile{position:absolute;left:var(--x);top:var(--y);width:var(--d);aspect-ratio:1;border:1px solid #c8c8c8;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#fff;cursor:pointer;transform:translate(-50%,-50%);font-size:2.55cqw;transition:transform .18s,border-color .18s}
 .tile:hover{transform:translate(-50%,-50%) scale(1.035);border-color:#171717}
 button:focus-visible,a:focus-visible{outline:2px solid #171717;outline-offset:4px}
@@ -68,6 +68,32 @@ html[lang=en] .reflections{font-size:4.6cqw}
 dialog{padding:32px 22px}dialog h2{font-size:32px}.article-list a{font-size:16px;gap:8px}.article-list span{max-width:28%}
 }
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
+.ticker{display:flex;align-items:stretch;background:#191919;color:white;font-size:15px;margin-bottom:12px}
+.ticker strong,.ticker-toggle{display:grid;place-items:center;flex:none;background:white;color:#191919;border:1px solid #191919}
+.ticker strong{text-transform:uppercase;letter-spacing:.08em;padding:0 20px;font-size:14px}
+.ticker button{cursor:pointer}
+.ticker-window{min-width:0;flex:1;overflow-x:auto;scrollbar-width:thin}
+.ticker-track,.ticker-items{display:flex;width:max-content;min-width:100%}
+.ticker-items{justify-content:space-around;align-items:center}
+.ticker-items button{border:0;background:none;white-space:nowrap;min-height:46px;padding:0 18px}
+.ticker-items button:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;vertical-align:middle;margin-right:28px}
+.ticker-items button:hover{text-decoration:underline;text-underline-offset:4px}
+.ticker button:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.ticker-toggle{width:46px}
+.ticker-toggle[hidden]{display:none}
+.ticker-toggle:before{content:"";width:5px;height:14px;border:solid currentColor;border-width:0 3px}
+.ticker.paused .ticker-toggle:before{width:0;height:0;border-width:8px 0 8px 12px;border-color:transparent transparent transparent currentColor}
+.ticker.running .ticker-window{overflow:clip;container-type:inline-size}
+.ticker.running .ticker-items{min-width:100cqw;flex:none}
+.ticker.running .ticker-track{animation:roll var(--duration,30s) linear infinite}
+.ticker.paused .ticker-track,body:has(dialog[open]) .ticker-track{animation-play-state:paused}
+@media(hover:hover){.ticker-window:hover .ticker-track{animation-play-state:paused}}
+@keyframes roll{to{transform:translateX(-50%)}}
+.ticker:not(.running) .ticker-items[aria-hidden]{display:none}
+.ticker:not(.running) .ticker-items{flex-wrap:wrap;width:100%}
+.ticker:not(.running) .ticker-track{width:100%}
+.ticker:not(.running) .ticker-items button{white-space:normal}
+@media(max-width:700px){.ticker strong{font-size:12px;padding:0 9px}.ticker{font-size:14px}}
 </style>
 <link rel="stylesheet" href="{{ '/assets/css/typography.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>
@@ -85,6 +111,15 @@ dialog{padding:32px 22px}dialog h2{font-size:32px}.article-list a{font-size:16px
 </div>
 
 </main>
+<aside class="ticker" aria-label="Aktuálně">
+<strong>Aktuálně</strong>
+<div class="ticker-window"><div class="ticker-track"><div class="ticker-items">
+<button type="button" data-dialog="reflections" aria-haspopup="dialog">22. 12. · Co mě baví a co můžu sdílet s dětmi?</button>
+<button type="button" data-dialog="offering" aria-haspopup="dialog">Nabízím podpůrné rozhovory o mateřství</button>
+<button type="button" data-dialog="writing" aria-haspopup="dialog">Z archivu · Zajímavá škola pro syna v Albánii</button>
+</div></div></div>
+<button type="button" class="ticker-toggle" aria-label="Pozastavit pás" hidden></button>
+</aside>
 <footer><button class="footer-contact" data-dialog="contact" aria-haspopup="dialog" aria-label="Mama rafiki – otevřít kontakt">Mama rafiki</button></footer>
 <dialog id="reflections" aria-labelledby="reflections-title"><button class="close" aria-label="Zavřít">×</button><h2 id="reflections-title">Reflexe</h2>
 <article class="daily-reflection"><time datetime="2026-12-22">22. 12. 2026</time><p>Ráda bych zjistila, co mě přirozeně baví a které z těchto činností mohu sdílet se svými dětmi. Nechci neustále vymýšlet aktivity, jejichž jediným účelem je děti zabavit nebo rozvíjet. Chtěla bych, aby se stávaly součástí mého života, stejně jako jsem já součástí toho jejich. Myslím si, že děti mohou mnoho získat už jen tím, že vidí dospělého člověka, který se s opravdovým zájmem něčemu věnuje. Nemusím se neustále stylizovat do role jejich učitelky, animátorky nebo vychovatelky.</p></article>
@@ -104,6 +139,26 @@ dialog{padding:32px 22px}dialog h2{font-size:32px}.article-list a{font-size:16px
 </div></dialog>
 <dialog id="working" aria-labelledby="working-title"><button class="close" aria-label="Zavřít">×</button><h2 id="working-title">Pracuji</h2><div class="contact"><p>Jsem Josefína Drbálková, novinářka.</p><p><a href="mailto:josefina.drbalkova@email.cz">Napište mi</a></p></div></dialog>
 <script>
+const ticker=document.querySelector('.ticker'), track=ticker.querySelector('.ticker-track'), items=track.firstElementChild, toggle=ticker.querySelector('.ticker-toggle');
+const copy=items.cloneNode(true);
+copy.setAttribute('aria-hidden','true');
+copy.querySelectorAll('button').forEach(button=>button.tabIndex=-1);
+track.append(copy);
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+function updateTicker(){
+ const run=!motion.matches&&!items.querySelector(':focus-visible');
+ ticker.classList.toggle('running',run);
+ toggle.hidden=motion.matches;
+}
+new ResizeObserver(()=>ticker.style.setProperty('--duration',items.offsetWidth/38+'s')).observe(items);
+motion.addEventListener('change',updateTicker);
+items.addEventListener('focusin',updateTicker);
+items.addEventListener('focusout',()=>requestAnimationFrame(updateTicker));
+toggle.addEventListener('click',()=>{
+ const paused=ticker.classList.toggle('paused');
+ toggle.setAttribute('aria-label',paused?'Spustit pás':'Pozastavit pás');
+});
+updateTicker();
 document.querySelectorAll('[data-dialog]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.dialog).showModal()));
 document.querySelectorAll('dialog').forEach(dialog=>{
 dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
