@@ -3,7 +3,7 @@ layout: homepage
 title: Motherhood and family life
 lang: en
 translation_key: home
-description: "Josefína Drbálková’s personal blog about motherhood, family and everyday life. Honest experiences from a mum of three and supportive conversations about motherhood."
+description: "Josefína Drbálková, journalist and mother of three boys. Articles on family life and supportive conversations about breastfeeding and motherhood in Dolní Břežany near Prague."
 locale: en_GB
 seo:
   type: WebSite
@@ -134,6 +134,7 @@ dialog{padding:32px 22px}dialog h2{font-size:32px}.article-list a{font-size:16px
 <h3>Space for you and your experience of motherhood</h3>
 <p>I offer supportive conversations about breastfeeding and motherhood: space for your questions, a listening ear and shared experiences.</p>
 <p class="about-scope">I draw on my own experience of breastfeeding. I have no professional training or certification in lactation counselling. My support does not replace care from a lactation consultant or healthcare professional.</p>
+<p><a href="{% link en/laktacni_poradenstvi.html %}">Breastfeeding support in Dolní Břežany near Prague</a></p>
 <address>Dělnická 393, Dolní Břežany, 252 41</address>
 <button class="support-contact" data-dialog="contact" aria-haspopup="dialog">Get in touch</button>
 </div></dialog>

@@ -3,7 +3,7 @@ layout: homepage
 title: Mateřství a rodinný život
 lang: cs
 translation_key: home
-description: "Osobní blog Josefíny Drbálkové o mateřství, rodině a každodenním životě. Autentické zkušenosti mámy tří synů a podpůrné rozhovory o mateřství."
+description: "Josefína Drbálková, novinářka a máma tří synů. Články o rodinném životě a podpůrné rozhovory o kojení a mateřství v Dolních Břežanech u Prahy."
 locale: cs_CZ
 seo:
   type: WebSite
@@ -136,6 +136,7 @@ dialog{padding:32px 22px}dialog h2{font-size:32px}.article-list a{font-size:16px
 <h3>Prostor pro vás a vaše mateřství</h3>
 <p>Nabízím podpůrné rozhovory o kojení a mateřství — prostor pro vaše otázky, naslouchání a sdílení zkušeností.</p>
 <p class="about-scope">Vycházím z vlastní zkušenosti s kojením. Nemám odborné vzdělání ani certifikaci v laktačním poradenství. Moje podpora nenahrazuje péči laktační poradkyně nebo zdravotníka.</p>
+<p><a href="{% link cs/laktacni_poradenstvi.html %}">Podpora při kojení v Dolních Břežanech u Prahy</a></p>
 <address>Dělnická 393, Dolní Břežany, 252 41</address>
 <button class="support-contact" data-dialog="contact" aria-haspopup="dialog">Ozvěte se mi</button>
 </div></dialog>
